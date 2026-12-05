@@ -50,7 +50,7 @@
 ### 安装
 
 **方法 1：SD 卡 + Launcher**
-1. 下载 [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)（或 [Releases](../../releases) 里的文件）
+1. 下载 [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)
 2. 拷到 SD 卡
 3. 在 Cardputer 上用 [Launcher](https://github.com/bmorcelli/Launcher) 选择这个文件安装
 
@@ -126,7 +126,7 @@ Hold the Cardputer **rotated 90° counter-clockwise** (keyboard on the right, sc
 ### Install
 
 **Option 1: SD card + Launcher**
-1. Download [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin) (or the file under [Releases](../../releases))
+1. Download [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)
 2. Copy it to your SD card
 3. Install it on the Cardputer with [Launcher](https://github.com/bmorcelli/Launcher)
 
