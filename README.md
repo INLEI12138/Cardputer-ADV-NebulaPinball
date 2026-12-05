@@ -50,12 +50,13 @@
 ### 安装
 
 **方法 1：SD 卡 + Launcher**
-1. 下载 [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)
+1. 下载 [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)（应用固件，给 Launcher 用）
 2. 拷到 SD 卡
 3. 在 Cardputer 上用 [Launcher](https://github.com/bmorcelli/Launcher) 选择这个文件安装
 
 **方法 2：M5Burner**
 在 M5Burner 里搜索 **Nebula Pinball**，选择 Cardputer 设备烧录。
+也可以用 esptool 把 [`bin/NebulaPinball-M5Burner.bin`](bin/NebulaPinball-M5Burner.bin)（合并好的完整固件）烧到地址 `0x0`。
 
 **方法 3：自己编译**
 ```bash
@@ -126,12 +127,13 @@ Hold the Cardputer **rotated 90° counter-clockwise** (keyboard on the right, sc
 ### Install
 
 **Option 1: SD card + Launcher**
-1. Download [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin)
+1. Download [`bin/NebulaPinball.bin`](bin/NebulaPinball.bin) (app image for Launcher)
 2. Copy it to your SD card
 3. Install it on the Cardputer with [Launcher](https://github.com/bmorcelli/Launcher)
 
 **Option 2: M5Burner**
 Search for **Nebula Pinball** in M5Burner and flash it to your Cardputer.
+You can also flash [`bin/NebulaPinball-M5Burner.bin`](bin/NebulaPinball-M5Burner.bin) (merged full image) at offset `0x0` with esptool.
 
 **Option 3: Build from source**
 ```bash
